@@ -61,7 +61,7 @@ rot = R.from_euler('x', 90, degrees=True)
 magnets.rotate(rot, anchor=(0, 0, 0))
 
 # Shift the whole 2D MOT assembly 20 cm below the 3D MOT chamber center
-magnets.move((0, 0, -0.2))
+magnets.move((0, 0, 0.25))
 
 # wrap it up
 mag_field_2D_MOT = MagpylibWrapper(magnets)
@@ -229,12 +229,12 @@ las_y_plus = GaussianLaserBeam(wavelength=intercombination.wavelength, waist=6e-
 las_y_minus = GaussianLaserBeam(wavelength=intercombination.wavelength, waist=6e-3, waist_position=(0, 0, 0), direction=(0,-1,0))
 
 # Set power (can increase if we want power broadening)
-las_z_up.set_power_from_I(5 * intercombination.Isat)
-las_z_down.set_power_from_I(5 * intercombination.Isat)
-las_x_plus.set_power_from_I(5 * intercombination.Isat)
-las_x_minus.set_power_from_I(5 * intercombination.Isat)
-las_y_plus.set_power_from_I(5 * intercombination.Isat)
-las_y_minus.set_power_from_I(5 * intercombination.Isat)
+las_z_up.set_power_from_I(2 * intercombination.Isat)
+las_z_down.set_power_from_I(2 * intercombination.Isat)
+las_x_plus.set_power_from_I(2 * intercombination.Isat)
+las_x_minus.set_power_from_I(2 * intercombination.Isat)
+las_y_plus.set_power_from_I(2 * intercombination.Isat)
+las_y_minus.set_power_from_I(2 * intercombination.Isat)
 
 # Assign Polarizations (Must be Circular and match the anti-Helmholtz field signs!)
 las_z_up.polarization = CircularRight()
@@ -260,12 +260,12 @@ gravity = ConstantForce(field_value=grav_force, tag="gravity")
 
 config = Configuration()
 config.atom = atom
-config += laser_1, gravity, mag_field_3D_MOT, mag_field_2D_MOT
+config +=  gravity, mag_field_3D_MOT, mag_field_2D_MOT
 config += las_z_up, las_z_down, las_x_plus, las_x_minus, las_y_plus, las_y_minus
 
 # # Set a red-detuning relative to the intercombination transition
-detuning_push = -intercombination.Gamma/2  # red-detuning for pushing
-config.add_atomlight_coupling("las1", "intercombination", detuning_push) # Arguments: laser = "las1", transition = intercombination", detuning = detuning_push
+# detuning_push = -intercombination.Gamma/2  # red-detuning for pushing
+# config.add_atomlight_coupling("las1", "intercombination", detuning_push) # Arguments: laser = "las1", transition = intercombination", detuning = detuning_push
 
 # Tie all 6 lasers to the intercombination transition simultaneously
 detuning_3D_mot = -intercombination.Gamma/2 # red-detuning for trapping
@@ -274,8 +274,8 @@ for tag in ["z_up", "z_down", "x_plus", "x_minus", "y_plus", "y_minus"]:
 
 # - simulation
 sim = RK4(config=config)
-t = np.linspace(0, 2, 6000) # timesteps for integration
-u0 = (0, 0, -0.2, 0, 0, 0) # atom starts with vz=100m/s
+t = np.linspace(0, 0.5, 1500) # timesteps for integration
+u0 = (0, 0, 0.25, 0, 0, 0) # atom starts with vz=100m/s
 res = sim.integrate(u0, t)
 
 # plot
