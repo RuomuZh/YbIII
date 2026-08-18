@@ -22,7 +22,7 @@ from atomsmltr.environment import (
 )
 from atomsmltr.environment.fields.magnetic.magpylib import MagpylibWrapper
 
-def mot3d_coil(I=35, config="AH", plot_obj=False):
+def mot3d_coil(I=35, config="AH", plot_obj=False, turns = 1, windings = 1, coil_spacing = 0, coil_diameter = 2 * 2.15 * 0.0254, error = 0):
 
     if config=="H":
         curr_up = -I
@@ -35,22 +35,22 @@ def mot3d_coil(I=35, config="AH", plot_obj=False):
             raise ValueError("Invalid 3D MOT Coil Configuration")
 
     # Turns
-    T = 3
+    T = turns # 3 
     # Windings
-    W = 2
+    W = windings #2
 
     # Spacing between windings
-    s = 1.37 * 0.001 # in mm
+    s = coil_spacing #1.37 * 0.001 # in mm 
 
     # Diameter
     # d - Inner diameter
-    d = 66.167 * 0.001 # in mm
+    d =  coil_diameter #2.15 inch single coil RADIUS #66.167 * 0.001 # in mm       #  
 
     # Error
     e = 0 # in mm
 
     # Position of coils
-    z_1 = 17.78 * 0.001 + e
+    z_1 = d/4# #for anti helmholtz configuration #17.78 * 0.001 + e 
     z_2 = -z_1
 
     coil = magpy.Collection()
@@ -85,6 +85,7 @@ def mot3d_coil(I=35, config="AH", plot_obj=False):
 
 def PlotAxialBField(magFieldList, plotRange = np.linspace(-0.1, 0.1, 1000)):
     fig, ax = plt.subplots(1,3)
+    title = ['x', 'y', 'z']
     for i in range(0,3):
         r = np.zeros((plotRange.size, 3), dtype=float)
         r[:,i] = plotRange
@@ -94,16 +95,43 @@ def PlotAxialBField(magFieldList, plotRange = np.linspace(-0.1, 0.1, 1000)):
                 B = magField.get_value(r)
             else:
                 B += magField.get_value(r)
+        B = B * 1e4 #atmsmltr gives values in Tesla, convert to Gauss
         Bx, By, Bz = B.T
 
         ax[i].plot(plotRange, Bx, label = "Bx")
         ax[i].plot(plotRange, By, label = "By")
         ax[i].plot(plotRange, Bz, label = "Bz")
         ax[i].legend()
-        title = ['x', 'y', 'z']
+        
         ax[i].set_title(f"B field along {title[i]} axis",fontsize = 18)
         ax[i].set_xlabel("distance (m)",fontsize = 18)
         ax[i].set_ylabel("B (G)",fontsize = 18)
+    plt.show()
+
+def PlotAxialBFieldGradient(magFieldList, plotRange = np.linspace(-0.1, 0.1, 1000)):
+    fig, ax = plt.subplots(1,3)
+    title = ['x', 'y', 'z']
+    for i in range(0,3):
+        r = np.zeros((plotRange.size, 3), dtype=float)
+        r[:,i] = plotRange
+
+        for j, magField in enumerate(magFieldList):
+            if j == 0 :
+                B = magField.get_value(r)
+            else:
+                B += magField.get_value(r)
+
+        Bx, By, Bz = B.T
+        dr = (plotRange[1] - plotRange[0]) 
+
+        #direct differentiation gives T/m, which is 100 G/cm, so multiply by 100 and then plot
+        ax[i].plot(plotRange[1:] , 100 * np.diff(Bx, 1)/dr, label = "Bx")
+        ax[i].plot(plotRange[1:], 100 * np.diff(By, 1)/dr, label = "By")
+        ax[i].plot(plotRange[1:], 100 * np.diff(Bz, 1)/dr, label = "Bz")
+        ax[i].legend()
+        ax[i].set_title(f"B field gradient along {title[i]} axis",fontsize = 18)
+        ax[i].set_xlabel("distance (m)",fontsize = 18)
+        ax[i].set_ylabel("B (G/cm)",fontsize = 18)
     plt.show()
 
 def PlotSetup(config):
@@ -114,8 +142,13 @@ def PlotSetup(config):
     magnets = []
     for magnet in config.list_magnetic_fields():
         magnets.append(config.get_magnetic_field_copy(magnet).magpy_object)
-    magpy.show(magnets, backend= 'matplotlib')
-    ax = plt.gca()
+
+    if len(magnets) != 0:
+        magpy.show(magnets, backend= 'matplotlib')
+        ax = plt.gca()
+    else:
+        fig, ax = plt.subplots(1,1)
+
     #Plot all lasers
     for beam in config.list_lasers():
         config.get_laser_copy(beam).plot3D(ax, color = "green")
