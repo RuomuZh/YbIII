@@ -156,4 +156,4 @@ def PlotSetup(config):
     ax.set_xlabel("x (m)" ,fontsize = 18)
     ax.set_ylabel("y (m)" ,fontsize = 18)
     ax.set_zlabel("z (m)" ,fontsize = 18)
-    plt.show()
+    plt.show()   
