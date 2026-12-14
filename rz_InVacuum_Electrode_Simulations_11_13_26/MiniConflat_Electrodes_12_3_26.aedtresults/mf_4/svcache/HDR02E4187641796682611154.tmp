@@ -1,0 +1,55 @@
+SimValueCacheVersionID=1
+$begin 'SimValueInfos'
+	NextUniqueID=3
+	MoveBackwards=false
+	$begin 'SimValue'
+		ID=0
+		$begin 'SimValueParams'
+			QuantityName='Voltage'
+			ValueState(67, 9, 1, 1)
+			MatrixSize(0, 0)
+		$end 'SimValueParams'
+	$end 'SimValue'
+	$begin 'SimValue'
+		ID=1
+		$begin 'SimValueParams'
+			QuantityName='Mag_E'
+			ValueState(154, 23, 1, 1)
+			MatrixSize(0, 0)
+		$end 'SimValueParams'
+	$end 'SimValue'
+	$begin 'SimValue'
+		ID=2
+		$begin 'SimValueParams'
+			QuantityName='Area(TopBucketMetal)'
+			ValueState(235, 35, 1, 1)
+			MatrixSize(0, 0)
+		$end 'SimValueParams'
+	$end 'SimValue'
+$end 'SimValueInfos'
+$begin 'SimValueCache'
+	$begin 'DesignMap'
+		DesignID=4
+		$begin 'SolutionMap'
+			$begin 'ContextMap'
+				SolutionID=108
+			$end 'ContextMap'
+			$begin 'ContextMap'
+				SolutionID=109
+				$begin 'VersionMap'
+					$begin 'ReportTypeSolnDef'
+						ReportType=9
+						SimValueContext(0, 0, 2, 0, false, false, 1366, 1, 0, 1, 1, '', 0, 0, 'PC', false, '101')
+					$end 'ReportTypeSolnDef'
+					$begin 'MajorVVMap'
+						VersionID=1717
+						$begin 'MinorVVMap'
+							MajorVariation='$boundsize=\'8.6999999999999993in\' boundSize=\'15in\''
+							MinorCacheFile='min250913224179702645685.tmp'
+						$end 'MinorVVMap'
+					$end 'MajorVVMap'
+				$end 'VersionMap'
+			$end 'ContextMap'
+		$end 'SolutionMap'
+	$end 'DesignMap'
+$end 'SimValueCache'

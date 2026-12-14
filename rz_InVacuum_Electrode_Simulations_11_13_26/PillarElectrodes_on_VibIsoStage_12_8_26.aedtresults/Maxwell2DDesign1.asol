@@ -1,0 +1,139 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000012, day=000000000014, hour=000000000016, min=000000000013, sec=000000000008)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000003668, lin=000000000118, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock95'
+	SolutionName='AdaptivePass'
+	SolutionID=36
+	V=498
+	$begin 'States'
+		F(VID=38, Ver=498)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'NFSP'
+		$begin 'SubData'
+			ID=10
+			NFSP(VID=38, Ver=498, File='DV38_SOL36_NFSP10_V498.sd')
+		$end 'SubData'
+	$end 'NFSP'
+$end 'SolutionBlock95'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=35, Instance=\'$boundsize=\\\'10in\\\'\', Solution=-3, VersionID=498)'='SolutionBlock98'
+	'SolutionKey(SimSetup=35, Instance=\'SetupDefinition\', Solution=-1, VersionID=498)'='SolutionBlock97'
+	'SolutionKey(SimSetup=35, Instance=\'SolutionDefinition\', Solution=36, VersionID=498)'='SolutionBlock95'
+	'SolutionKey(SimSetup=35, Instance=\'SolutionDefinition\', Solution=37, VersionID=498)'='SolutionBlock96'
+$end 'BlockMapName'
+$begin 'SolutionBlock96'
+	SolutionName='LastAdaptive'
+	SolutionID=37
+	V=498
+	$begin 'States'
+		F(VID=38, Ver=498)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'Fields'
+		IDDblMap(348, -1)
+		$begin 'DataMap'
+			VID=38
+			Ver=498
+			Field(DblID=348, Dir='DV38_SOL37_V498.Field348/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock96'
+$begin 'SolutionBlock97'
+	SimSetupID=35
+	SimSetupName='Setup1'
+	VersionID=498
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		IDDblMap(346, 1, 349, 2, 350, 3, 351, 4, 352, 5, 397, 6, 398, 7, 399, 8)
+		$begin 'DataMap'
+			VID=38
+			Ver=498
+			M(DblID=351, Dir='DV38_S35_V498.cmesh351/')
+			M(DblID=352, Dir='DV38_S35_V498.cmesh352/')
+		$end 'DataMap'
+	$end 'CurrMeshes'
+	$begin 'MeshOps'
+		OPS(VID=38, Ver=498, ID=0)
+	$end 'MeshOps'
+	$begin 'LastPassNumbers'
+		LP(VID=38, Ver=498, P=4)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=38, Ver=498, File='DV38_S35_V498.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=38, Ver=498, Dir='DV38_S35_MI0_V498.sd/')
+		$end 'SubData'
+	$end 'MI'
+	$begin 'MeshGeomInfo'
+		MGI(VID=38, Ver=498, Dir='DV38_S35_V498_MGI/')
+	$end 'MeshGeomInfo'
+$end 'SolutionBlock97'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='Maxwell2DDesign1'
+	VersionID=307
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=538
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='$boundsize=\'10in\'', ID=38)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		M(VID=38, Ver=307, Dir='DV38_V307.imesh/')
+	$end 'InitialMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=38, Ver=307, Dir='DV38_MI0_V307.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock1'
+$begin 'SolutionBlock98'
+	ConvSetupName='eConv'
+	MaxPasses='10'
+	MinPasses='2'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(p=1, de_ee='(1.1568, N/A)', ee=1.15684244263509, tri=784, te=5.341041377626204e-11)
+	c(p=2, de_ee='(0.73911, 1.7844)', ee=0.7391051593347459, tri=1076, te=5.245735171885673e-11, de=1.784412420764458)
+	c(p=3, de_ee='(0.38328, 1.0891)', ee=0.3832836127238041, tri=1480, te=5.188602029633824e-11, de=1.089135085546293)
+	c(p=4, de_ee='(0.23841, 0.39306)', ee=0.2384091836308219, tri=1924, te=5.168207741516406e-11, de=0.3930594021460753)
+$end 'SolutionBlock98'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock98(pos=3047, lin=106, lvl=0)
+		SolutionBlock95(pos=370, lin=1, lvl=0)
+		BlockMapName(pos=772, lin=21, lvl=0)
+		SolutionBlock96(pos=1273, lin=28, lvl=0)
+		SolutionBlock97(pos=1705, lin=50, lvl=0)
+		SolutionBlock1(pos=2528, lin=83, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=3668, lin=118, lvl=0)
+	$end '$index$'
+$end '$index$'

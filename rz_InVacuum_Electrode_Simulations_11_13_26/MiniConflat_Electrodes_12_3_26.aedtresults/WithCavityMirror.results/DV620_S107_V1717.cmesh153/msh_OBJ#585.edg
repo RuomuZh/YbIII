@@ -1,0 +1,374 @@
+Edge 25 18 NumFc 1 74 
+Edge 21 26 NumFc 1 78 
+Edge 50 21 NumFc 1 176 
+Edge 18 52 NumFc 1 182 
+Edge 52 72 NumFc 1 268 
+Edge 80 50 NumFc 1 296 
+Edge 10 84 NumFc 1 304 
+Edge 12 85 NumFc 1 308 
+Edge 90 13 NumFc 1 326 
+Edge 91 14 NumFc 1 330 
+Edge 96 93 NumFc 1 372 
+Edge 102 98 NumFc 1 376 
+Edge 98 133 NumFc 1 520 
+Edge 128 96 NumFc 1 522 
+Edge 142 140 NumFc 1 537 
+Edge 54 90 NumFc 1 542 
+Edge 56 91 NumFc 1 544 
+Edge 148 31 NumFc 1 577 
+Edge 149 32 NumFc 1 581 
+Edge 82 129 NumFc 1 602 
+Edge 87 139 NumFc 1 620 
+Edge 71 160 NumFc 1 692 
+Edge 76 161 NumFc 1 696 
+Edge 164 71 NumFc 1 742 
+Edge 89 164 NumFc 1 744 
+Edge 165 76 NumFc 1 746 
+Edge 94 165 NumFc 1 748 
+Edge 157 142 NumFc 1 751 
+Edge 177 132 NumFc 1 843 
+Edge 23 179 NumFc 1 849 
+Edge 175 172 NumFc 1 877 
+Edge 173 178 NumFc 1 907 
+Edge 172 191 NumFc 1 949 
+Edge 180 173 NumFc 1 957 
+Edge 199 201 NumFc 1 966 
+Edge 203 205 NumFc 1 980 
+Edge 121 206 NumFc 1 987 
+Edge 26 207 NumFc 1 990 
+Edge 208 25 NumFc 1 994 
+Edge 204 212 NumFc 1 1013 
+Edge 201 213 NumFc 1 1016 
+Edge 214 200 NumFc 1 1023 
+Edge 205 128 NumFc 1 1026 
+Edge 133 199 NumFc 1 1028 
+Edge 207 215 NumFc 1 1030 
+Edge 209 208 NumFc 1 1034 
+Edge 213 216 NumFc 1 1040 
+Edge 218 210 NumFc 1 1051 
+Edge 194 202 NumFc 1 1055 
+Edge 211 203 NumFc 1 1056 
+Edge 219 30 NumFc 1 1061 
+Edge 190 218 NumFc 1 1063 
+Edge 215 220 NumFc 1 1064 
+Edge 159 126 NumFc 1 1069 
+Edge 158 117 NumFc 1 1071 
+Edge 217 214 NumFc 1 1073 
+Edge 221 211 NumFc 1 1076 
+Edge 212 222 NumFc 1 1079 
+Edge 202 177 NumFc 1 1083 
+Edge 179 223 NumFc 1 1085 
+Edge 223 209 NumFc 1 1086 
+Edge 224 221 NumFc 1 1090 
+Edge 124 149 NumFc 1 1093 
+Edge 115 148 NumFc 1 1095 
+Edge 182 225 NumFc 1 1097 
+Edge 225 180 NumFc 1 1099 
+Edge 226 189 NumFc 1 1101 
+Edge 191 226 NumFc 1 1103 
+Edge 109 168 NumFc 1 1105 
+Edge 78 171 NumFc 1 1107 
+Edge 167 113 NumFc 1 1109 
+Edge 170 77 NumFc 1 1111 
+Edge 227 224 NumFc 1 1113 
+Edge 222 227 NumFc 1 1115 
+Edge 228 217 NumFc 1 1117 
+Edge 216 228 NumFc 1 1119 
+Edge 220 219 NumFc 1 1121 
+Edge 231 229 NumFc 1 1126 
+Edge 234 232 NumFc 1 1132 
+Edge 229 236 NumFc 1 1136 
+Edge 232 231 NumFc 1 1140 
+Edge 238 235 NumFc 2 1149 1148 
+Edge 237 233 NumFc 2 1151 1150 
+Edge 239 230 NumFc 1 1154 
+Edge 230 240 NumFc 1 1158 
+Edge 240 237 NumFc 2 1161 1160 
+Edge 235 239 NumFc 2 1163 1162 
+Edge 236 242 NumFc 1 1170 
+Edge 242 243 NumFc 1 1172 
+Edge 243 241 NumFc 1 1174 
+Edge 244 234 NumFc 1 1176 
+Edge 241 245 NumFc 2 1181 1180 
+Edge 245 238 NumFc 2 1183 1182 
+Edge 233 246 NumFc 2 1185 1184 
+Edge 246 244 NumFc 2 1187 1186 
+Edge 247 248 NumFc 2 1198 1199 
+Edge 249 247 NumFc 2 1202 1203 
+Edge 225 250 NumFc 2 1205 1204 
+Edge 251 254 NumFc 2 1221 1220 
+Edge 254 252 NumFc 1 1222 
+Edge 252 255 NumFc 2 1226 1227 
+Edge 255 249 NumFc 2 1228 1229 
+Edge 260 258 NumFc 2 1257 1256 
+Edge 258 227 NumFc 2 1279 1278 
+Edge 262 263 NumFc 2 1285 1284 
+Edge 263 259 NumFc 2 1287 1286 
+Edge 252 239 NumFc 1 1294 
+Edge 245 262 NumFc 2 1303 1302 
+Edge 273 274 NumFc 1 1340 
+Edge 274 276 NumFc 1 1352 
+Edge 267 279 NumFc 1 1381 
+Edge 276 283 NumFc 1 1404 
+Edge 270 285 NumFc 1 1413 
+Edge 286 273 NumFc 1 1420 
+Edge 285 293 NumFc 1 1455 
+Edge 294 284 NumFc 1 1459 
+Edge 283 288 NumFc 1 1465 
+Edge 287 295 NumFc 1 1471 
+Edge 295 286 NumFc 1 1472 
+Edge 296 294 NumFc 1 1485 
+Edge 293 297 NumFc 1 1487 
+Edge 297 241 NumFc 1 1493 
+Edge 244 296 NumFc 1 1495 
+Edge 301 303 NumFc 2 1529 1528 
+Edge 302 301 NumFc 2 1533 1532 
+Edge 303 304 NumFc 2 1539 1538 
+Edge 306 305 NumFc 2 1545 1544 
+Edge 228 300 NumFc 2 1551 1550 
+Edge 307 308 NumFc 2 1555 1554 
+Edge 240 306 NumFc 1 1558 
+Edge 304 246 NumFc 2 1565 1564 
+Edge 305 307 NumFc 2 1567 1566 
+Edge 308 175 NumFc 2 1569 1568 
+Edge 216 295 NumFc 1 1596 
+Edge 306 312 NumFc 1 1632 
+Edge 312 311 NumFc 2 1635 1634 
+Edge 311 309 NumFc 2 1637 1636 
+Edge 316 315 NumFc 2 1688 1689 
+Edge 314 319 NumFc 2 1690 1691 
+Edge 251 317 NumFc 2 1692 1693 
+Edge 318 311 NumFc 2 1694 1695 
+Edge 326 324 NumFc 1 1716 
+Edge 325 223 NumFc 1 1726 
+Edge 327 326 NumFc 1 1728 
+Edge 194 327 NumFc 2 1730 1731 
+Edge 321 317 NumFc 2 1738 1739 
+Edge 337 335 NumFc 1 1784 
+Edge 336 337 NumFc 1 1786 
+Edge 342 339 NumFc 1 1815 
+Edge 335 325 NumFc 1 1822 
+Edge 345 336 NumFc 1 1830 
+Edge 341 347 NumFc 1 1845 
+Edge 348 342 NumFc 1 1847 
+Edge 350 338 NumFc 1 1861 
+Edge 349 351 NumFc 1 1863 
+Edge 351 345 NumFc 1 1864 
+Edge 352 350 NumFc 1 1867 
+Edge 347 352 NumFc 1 1869 
+Edge 327 348 NumFc 1 1871 
+Edge 220 351 NumFc 1 1894 
+Edge 352 218 NumFc 2 1896 1897 
+Edge 283 224 NumFc 1 1964 
+Edge 320 318 NumFc 2 1971 1970 
+Edge 340 359 NumFc 1 1817 
+Edge 359 341 NumFc 1 1817 
+Edge 363 194 NumFc 1 923 
+Edge 321 370 NumFc 2 1686 1687 
+Edge 370 182 NumFc 2 1686 1687 
+Edge 315 377 NumFc 2 1684 1685 
+Edge 377 321 NumFc 2 1684 1685 
+Edge 356 383 NumFc 1 1644 
+Edge 383 254 NumFc 1 1644 
+Edge 312 385 NumFc 1 1644 
+Edge 385 356 NumFc 1 1644 
+Edge 317 386 NumFc 2 1660 1661 
+Edge 386 316 NumFc 2 1660 1661 
+Edge 319 387 NumFc 2 1666 1667 
+Edge 387 318 NumFc 2 1666 1667 
+Edge 320 388 NumFc 2 1680 1681 
+Edge 388 314 NumFc 2 1680 1681 
+Edge 357 389 NumFc 1 917 
+Edge 389 182 NumFc 1 917 
+Edge 250 393 NumFc 2 1219 1218 
+Edge 393 251 NumFc 2 1219 1218 
+Edge 192 400 NumFc 1 917 
+Edge 400 357 NumFc 1 917 
+Edge 189 403 NumFc 1 903 
+Edge 403 358 NumFc 1 903 
+Edge 358 406 NumFc 1 903 
+Edge 406 187 NumFc 1 903 
+Edge 354 407 NumFc 1 945 
+Edge 407 355 NumFc 1 945 
+Edge 189 412 NumFc 2 1682 1683 
+Edge 412 320 NumFc 2 1682 1683 
+Edge 309 414 NumFc 2 1621 1620 
+Edge 414 226 NumFc 2 1621 1620 
+Edge 210 416 NumFc 1 1005 
+Edge 416 360 NumFc 1 1005 
+Edge 361 418 NumFc 1 1039 
+Edge 418 192 NumFc 1 1039 
+Edge 362 419 NumFc 1 923 
+Edge 419 363 NumFc 1 923 
+Edge 187 421 NumFc 1 1037 
+Edge 421 364 NumFc 1 1037 
+Edge 360 422 NumFc 1 1005 
+Edge 422 197 NumFc 1 1005 
+Edge 198 423 NumFc 1 1039 
+Edge 423 361 NumFc 1 1039 
+Edge 193 424 NumFc 1 923 
+Edge 424 362 NumFc 1 923 
+Edge 364 425 NumFc 1 1037 
+Edge 425 196 NumFc 1 1037 
+Edge 339 434 NumFc 1 1795 
+Edge 434 435 NumFc 1 1795 
+Edge 435 340 NumFc 1 1795 
+Edge 197 436 NumFc 1 939 
+Edge 436 353 NumFc 1 939 
+Edge 355 437 NumFc 1 945 
+Edge 437 198 NumFc 1 945 
+Edge 353 438 NumFc 1 939 
+Edge 438 193 NumFc 1 939 
+Edge 196 439 NumFc 1 945 
+Edge 439 354 NumFc 1 945 
+Edge 168 518 NumFc 1 767 
+Edge 518 51 NumFc 1 767 
+Edge 49 519 NumFc 1 765 
+Edge 519 167 NumFc 1 765 
+Edge 171 521 NumFc 1 783 
+Edge 521 48 NumFc 1 783 
+Edge 46 523 NumFc 1 781 
+Edge 523 170 NumFc 1 781 
+Edge 120 533 NumFc 1 447 
+Edge 533 121 NumFc 1 447 
+Edge 81 551 NumFc 1 298 
+Edge 551 82 NumFc 1 298 
+Edge 86 553 NumFc 1 316 
+Edge 553 87 NumFc 1 316 
+Edge 206 557 NumFc 1 1009 
+Edge 557 175 NumFc 1 1009 
+Edge 178 567 NumFc 1 847 
+Edge 567 157 NumFc 1 847 
+Edge 32 570 NumFc 1 171 
+Edge 570 49 NumFc 1 171 
+Edge 143 571 NumFc 1 733 
+Edge 571 572 NumFc 1 733 
+Edge 572 573 NumFc 1 733 
+Edge 573 123 NumFc 1 733 
+Edge 51 574 NumFc 1 181 
+Edge 574 44 NumFc 1 181 
+Edge 125 575 NumFc 1 737 
+Edge 575 576 NumFc 1 737 
+Edge 576 577 NumFc 1 737 
+Edge 577 144 NumFc 1 737 
+Edge 104 578 NumFc 1 601 
+Edge 578 114 NumFc 1 601 
+Edge 48 580 NumFc 1 169 
+Edge 580 42 NumFc 1 169 
+Edge 116 581 NumFc 1 591 
+Edge 581 582 NumFc 1 591 
+Edge 582 583 NumFc 1 591 
+Edge 583 103 NumFc 1 591 
+Edge 330 586 NumFc 1 1819 
+Edge 586 343 NumFc 1 1819 
+Edge 280 588 NumFc 1 1385 
+Edge 588 270 NumFc 1 1385 
+Edge 300 589 NumFc 2 1525 1524 
+Edge 589 302 NumFc 2 1525 1524 
+Edge 118 590 NumFc 1 909 
+Edge 590 591 NumFc 1 909 
+Edge 591 190 NumFc 1 909 
+Edge 343 592 NumFc 1 1855 
+Edge 592 349 NumFc 1 1855 
+Edge 322 593 NumFc 1 1710 
+Edge 593 594 NumFc 1 1710 
+Edge 594 595 NumFc 1 1710 
+Edge 595 596 NumFc 1 1710 
+Edge 596 325 NumFc 1 1710 
+Edge 259 597 NumFc 2 1265 1264 
+Edge 597 260 NumFc 2 1265 1264 
+Edge 284 598 NumFc 1 1409 
+Edge 598 267 NumFc 1 1409 
+Edge 288 599 NumFc 1 1431 
+Edge 599 280 NumFc 1 1431 
+Edge 279 600 NumFc 1 1427 
+Edge 600 287 NumFc 1 1427 
+Edge 323 602 NumFc 1 1702 
+Edge 602 322 NumFc 1 1702 
+Edge 24 603 NumFc 1 71 
+Edge 603 584 NumFc 1 71 
+Edge 584 604 NumFc 1 71 
+Edge 604 23 NumFc 1 71 
+Edge 338 606 NumFc 1 1789 
+Edge 606 330 NumFc 1 1789 
+Edge 29 607 NumFc 1 441 
+Edge 607 585 NumFc 1 441 
+Edge 585 608 NumFc 1 441 
+Edge 608 118 NumFc 1 441 
+Edge 30 610 NumFc 1 93 
+Edge 610 611 NumFc 1 93 
+Edge 611 612 NumFc 1 93 
+Edge 612 613 NumFc 1 93 
+Edge 613 29 NumFc 1 93 
+Edge 123 632 NumFc 1 453 
+Edge 632 124 NumFc 1 453 
+Edge 114 634 NumFc 1 427 
+Edge 634 115 NumFc 1 427 
+Edge 126 636 NumFc 1 463 
+Edge 636 125 NumFc 1 463 
+Edge 117 637 NumFc 1 437 
+Edge 637 116 NumFc 1 437 
+Edge 144 659 NumFc 1 551 
+Edge 659 660 NumFc 1 551 
+Edge 660 661 NumFc 1 551 
+Edge 661 109 NumFc 1 551 
+Edge 113 662 NumFc 1 549 
+Edge 662 663 NumFc 1 549 
+Edge 663 664 NumFc 1 549 
+Edge 664 143 NumFc 1 549 
+Edge 44 671 NumFc 1 683 
+Edge 671 672 NumFc 1 683 
+Edge 672 159 NumFc 1 683 
+Edge 42 673 NumFc 1 679 
+Edge 673 674 NumFc 1 679 
+Edge 674 158 NumFc 1 679 
+Edge 103 692 NumFc 1 379 
+Edge 692 693 NumFc 1 379 
+Edge 693 78 NumFc 1 379 
+Edge 77 694 NumFc 1 385 
+Edge 694 695 NumFc 1 385 
+Edge 695 104 NumFc 1 385 
+Edge 166 714 NumFc 1 975 
+Edge 714 204 NumFc 1 975 
+Edge 150 715 NumFc 1 755 
+Edge 715 166 NumFc 1 755 
+Edge 200 716 NumFc 1 961 
+Edge 716 169 NumFc 1 961 
+Edge 169 717 NumFc 1 777 
+Edge 717 153 NumFc 1 777 
+Edge 13 718 NumFc 1 34 
+Edge 718 12 NumFc 1 34 
+Edge 14 719 NumFc 1 38 
+Edge 719 10 NumFc 1 38 
+Edge 31 721 NumFc 1 159 
+Edge 721 722 NumFc 1 159 
+Edge 722 723 NumFc 1 159 
+Edge 723 46 NumFc 1 159 
+Edge 248 727 NumFc 2 1196 1197 
+Edge 727 178 NumFc 2 1196 1197 
+Edge 140 734 NumFc 1 657 
+Edge 734 150 NumFc 1 657 
+Edge 153 743 NumFc 1 675 
+Edge 743 120 NumFc 1 675 
+Edge 84 750 NumFc 1 756 
+Edge 750 81 NumFc 1 756 
+Edge 85 751 NumFc 1 760 
+Edge 751 86 NumFc 1 760 
+Edge 72 776 NumFc 1 518 
+Edge 776 89 NumFc 1 518 
+Edge 93 782 NumFc 1 528 
+Edge 782 94 NumFc 1 528 
+Edge 160 784 NumFc 1 798 
+Edge 784 54 NumFc 1 798 
+Edge 161 785 NumFc 1 800 
+Edge 785 56 NumFc 1 800 
+Edge 129 791 NumFc 1 470 
+Edge 791 80 NumFc 1 470 
+Edge 139 792 NumFc 1 524 
+Edge 792 102 NumFc 1 524 
+Edge 324 793 NumFc 1 1708 
+Edge 793 323 NumFc 1 1708 
+Edge 132 794 NumFc 1 483 
+Edge 794 587 NumFc 1 483 
+Edge 587 795 NumFc 1 483 
+Edge 795 24 NumFc 1 483 

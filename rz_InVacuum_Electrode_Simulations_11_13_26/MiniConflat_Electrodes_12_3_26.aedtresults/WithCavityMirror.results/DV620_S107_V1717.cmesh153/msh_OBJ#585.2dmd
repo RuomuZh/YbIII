@@ -1,0 +1,2579 @@
+'<header>'
+   file_format_version 'ansoft_cmu_abstract_model_version 1.0.0'
+   mesh_file_checksum 'npts=795; nedges= 2305; nelem= 1511; nfacets= 20  1070    16    16    34    16    35    17    15    14   128'
+'</header>'
+'<model>'
+   modelname 'no name'
+   user_unit_name meter
+   unit_conv 1
+   nbodies 17
+   facet_face_map_size 20
+   '<body>'
+      bodyid 2146485548
+      bodyname ''
+      sheet_body 0
+      nfaces 1
+      nedges 0
+      nmodelverts 0
+      '<face>'
+         face_id 2146485549
+         ncofacets 0
+      '</face>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 63
+      bodyname TopBucketMetal
+      sheet_body 1
+      nfaces 2
+      nedges 12
+      nmodelverts 0
+      '<face>'
+         face_id 169
+         ncofacets 1
+         '<cofacet>'
+            facet_id 37
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<face>'
+         face_id 170
+         ncofacets 1
+         '<cofacet>'
+            facet_id 41
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 706
+         nseg 1
+         '<segment>'
+            fromid 325
+            toid 223
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 172
+         nseg 1
+         '<segment>'
+            fromid 194
+            toid 327
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 174
+         nseg 1
+         '<segment>'
+            fromid 327
+            toid 326
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 89
+         nseg 10
+         '<segment>'
+            fromid 326
+            toid 324
+         '</segment>'
+         '<segment>'
+            fromid 324
+            toid 793
+         '</segment>'
+         '<segment>'
+            fromid 793
+            toid 323
+         '</segment>'
+         '<segment>'
+            fromid 602
+            toid 322
+         '</segment>'
+         '<segment>'
+            fromid 323
+            toid 602
+         '</segment>'
+         '<segment>'
+            fromid 595
+            toid 596
+         '</segment>'
+         '<segment>'
+            fromid 593
+            toid 594
+         '</segment>'
+         '<segment>'
+            fromid 594
+            toid 595
+         '</segment>'
+         '<segment>'
+            fromid 322
+            toid 593
+         '</segment>'
+         '<segment>'
+            fromid 596
+            toid 325
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 65
+         nseg 12
+         '<segment>'
+            fromid 202
+            toid 177
+         '</segment>'
+         '<segment>'
+            fromid 177
+            toid 132
+         '</segment>'
+         '<segment>'
+            fromid 795
+            toid 24
+         '</segment>'
+         '<segment>'
+            fromid 132
+            toid 794
+         '</segment>'
+         '<segment>'
+            fromid 587
+            toid 795
+         '</segment>'
+         '<segment>'
+            fromid 794
+            toid 587
+         '</segment>'
+         '<segment>'
+            fromid 604
+            toid 23
+         '</segment>'
+         '<segment>'
+            fromid 603
+            toid 584
+         '</segment>'
+         '<segment>'
+            fromid 24
+            toid 603
+         '</segment>'
+         '<segment>'
+            fromid 584
+            toid 604
+         '</segment>'
+         '<segment>'
+            fromid 23
+            toid 179
+         '</segment>'
+         '<segment>'
+            fromid 179
+            toid 223
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 176
+         nseg 1
+         '<segment>'
+            fromid 194
+            toid 202
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 707
+         nseg 1
+         '<segment>'
+            fromid 220
+            toid 351
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 171
+         nseg 1
+         '<segment>'
+            fromid 352
+            toid 218
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 87
+         nseg 8
+         '<segment>'
+            fromid 349
+            toid 351
+         '</segment>'
+         '<segment>'
+            fromid 343
+            toid 592
+         '</segment>'
+         '<segment>'
+            fromid 592
+            toid 349
+         '</segment>'
+         '<segment>'
+            fromid 330
+            toid 586
+         '</segment>'
+         '<segment>'
+            fromid 586
+            toid 343
+         '</segment>'
+         '<segment>'
+            fromid 338
+            toid 606
+         '</segment>'
+         '<segment>'
+            fromid 606
+            toid 330
+         '</segment>'
+         '<segment>'
+            fromid 350
+            toid 338
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 173
+         nseg 1
+         '<segment>'
+            fromid 352
+            toid 350
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 175
+         nseg 1
+         '<segment>'
+            fromid 190
+            toid 218
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 67
+         nseg 14
+         '<segment>'
+            fromid 220
+            toid 219
+         '</segment>'
+         '<segment>'
+            fromid 219
+            toid 30
+         '</segment>'
+         '<segment>'
+            fromid 30
+            toid 610
+         '</segment>'
+         '<segment>'
+            fromid 611
+            toid 612
+         '</segment>'
+         '<segment>'
+            fromid 610
+            toid 611
+         '</segment>'
+         '<segment>'
+            fromid 613
+            toid 29
+         '</segment>'
+         '<segment>'
+            fromid 612
+            toid 613
+         '</segment>'
+         '<segment>'
+            fromid 585
+            toid 608
+         '</segment>'
+         '<segment>'
+            fromid 608
+            toid 118
+         '</segment>'
+         '<segment>'
+            fromid 29
+            toid 607
+         '</segment>'
+         '<segment>'
+            fromid 607
+            toid 585
+         '</segment>'
+         '<segment>'
+            fromid 590
+            toid 591
+         '</segment>'
+         '<segment>'
+            fromid 118
+            toid 590
+         '</segment>'
+         '<segment>'
+            fromid 591
+            toid 190
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 133
+      bodyname TopBucketGlass
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 143
+         ncofacets 1
+         '<cofacet>'
+            facet_id 42
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 136
+         nseg 8
+         '<segment>'
+            fromid 348
+            toid 342
+         '</segment>'
+         '<segment>'
+            fromid 342
+            toid 339
+         '</segment>'
+         '<segment>'
+            fromid 434
+            toid 435
+         '</segment>'
+         '<segment>'
+            fromid 435
+            toid 340
+         '</segment>'
+         '<segment>'
+            fromid 339
+            toid 434
+         '</segment>'
+         '<segment>'
+            fromid 340
+            toid 359
+         '</segment>'
+         '<segment>'
+            fromid 359
+            toid 341
+         '</segment>'
+         '<segment>'
+            fromid 341
+            toid 347
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 135
+         nseg 2
+         '<segment>'
+            fromid 194
+            toid 327
+         '</segment>'
+         '<segment>'
+            fromid 327
+            toid 348
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 134
+         nseg 14
+         '<segment>'
+            fromid 218
+            toid 210
+         '</segment>'
+         '<segment>'
+            fromid 360
+            toid 422
+         '</segment>'
+         '<segment>'
+            fromid 210
+            toid 416
+         '</segment>'
+         '<segment>'
+            fromid 422
+            toid 197
+         '</segment>'
+         '<segment>'
+            fromid 416
+            toid 360
+         '</segment>'
+         '<segment>'
+            fromid 436
+            toid 353
+         '</segment>'
+         '<segment>'
+            fromid 197
+            toid 436
+         '</segment>'
+         '<segment>'
+            fromid 353
+            toid 438
+         '</segment>'
+         '<segment>'
+            fromid 438
+            toid 193
+         '</segment>'
+         '<segment>'
+            fromid 362
+            toid 419
+         '</segment>'
+         '<segment>'
+            fromid 193
+            toid 424
+         '</segment>'
+         '<segment>'
+            fromid 424
+            toid 362
+         '</segment>'
+         '<segment>'
+            fromid 363
+            toid 194
+         '</segment>'
+         '<segment>'
+            fromid 419
+            toid 363
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 137
+         nseg 2
+         '<segment>'
+            fromid 347
+            toid 352
+         '</segment>'
+         '<segment>'
+            fromid 352
+            toid 218
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 145
+      bodyname BotBucketGlass
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 155
+         ncofacets 1
+         '<cofacet>'
+            facet_id 27
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 148
+         nseg 8
+         '<segment>'
+            fromid 233
+            toid 246
+         '</segment>'
+         '<segment>'
+            fromid 237
+            toid 233
+         '</segment>'
+         '<segment>'
+            fromid 240
+            toid 237
+         '</segment>'
+         '<segment>'
+            fromid 230
+            toid 240
+         '</segment>'
+         '<segment>'
+            fromid 239
+            toid 230
+         '</segment>'
+         '<segment>'
+            fromid 235
+            toid 239
+         '</segment>'
+         '<segment>'
+            fromid 238
+            toid 235
+         '</segment>'
+         '<segment>'
+            fromid 245
+            toid 238
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 147
+         nseg 2
+         '<segment>'
+            fromid 244
+            toid 234
+         '</segment>'
+         '<segment>'
+            fromid 246
+            toid 244
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 146
+         nseg 6
+         '<segment>'
+            fromid 242
+            toid 243
+         '</segment>'
+         '<segment>'
+            fromid 236
+            toid 242
+         '</segment>'
+         '<segment>'
+            fromid 229
+            toid 236
+         '</segment>'
+         '<segment>'
+            fromid 231
+            toid 229
+         '</segment>'
+         '<segment>'
+            fromid 232
+            toid 231
+         '</segment>'
+         '<segment>'
+            fromid 234
+            toid 232
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 149
+         nseg 2
+         '<segment>'
+            fromid 241
+            toid 245
+         '</segment>'
+         '<segment>'
+            fromid 243
+            toid 241
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 354
+      bodyname VibIsoStage
+      sheet_body 1
+      nfaces 2
+      nedges 12
+      nmodelverts 0
+      '<face>'
+         face_id 611
+         ncofacets 1
+         '<cofacet>'
+            facet_id 32
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<face>'
+         face_id 612
+         ncofacets 1
+         '<cofacet>'
+            facet_id 29
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 614
+         nseg 1
+         '<segment>'
+            fromid 240
+            toid 306
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 616
+         nseg 4
+         '<segment>'
+            fromid 240
+            toid 237
+         '</segment>'
+         '<segment>'
+            fromid 237
+            toid 233
+         '</segment>'
+         '<segment>'
+            fromid 233
+            toid 246
+         '</segment>'
+         '<segment>'
+            fromid 304
+            toid 246
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 380
+         nseg 6
+         '<segment>'
+            fromid 303
+            toid 304
+         '</segment>'
+         '<segment>'
+            fromid 301
+            toid 303
+         '</segment>'
+         '<segment>'
+            fromid 302
+            toid 301
+         '</segment>'
+         '<segment>'
+            fromid 300
+            toid 589
+         '</segment>'
+         '<segment>'
+            fromid 589
+            toid 302
+         '</segment>'
+         '<segment>'
+            fromid 228
+            toid 300
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 617
+         nseg 4
+         '<segment>'
+            fromid 308
+            toid 175
+         '</segment>'
+         '<segment>'
+            fromid 307
+            toid 308
+         '</segment>'
+         '<segment>'
+            fromid 305
+            toid 307
+         '</segment>'
+         '<segment>'
+            fromid 306
+            toid 305
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 356
+         nseg 9
+         '<segment>'
+            fromid 169
+            toid 717
+         '</segment>'
+         '<segment>'
+            fromid 717
+            toid 153
+         '</segment>'
+         '<segment>'
+            fromid 153
+            toid 743
+         '</segment>'
+         '<segment>'
+            fromid 743
+            toid 120
+         '</segment>'
+         '<segment>'
+            fromid 533
+            toid 121
+         '</segment>'
+         '<segment>'
+            fromid 120
+            toid 533
+         '</segment>'
+         '<segment>'
+            fromid 121
+            toid 206
+         '</segment>'
+         '<segment>'
+            fromid 557
+            toid 175
+         '</segment>'
+         '<segment>'
+            fromid 206
+            toid 557
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 382
+         nseg 5
+         '<segment>'
+            fromid 228
+            toid 217
+         '</segment>'
+         '<segment>'
+            fromid 217
+            toid 214
+         '</segment>'
+         '<segment>'
+            fromid 214
+            toid 200
+         '</segment>'
+         '<segment>'
+            fromid 716
+            toid 169
+         '</segment>'
+         '<segment>'
+            fromid 200
+            toid 716
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 613
+         nseg 1
+         '<segment>'
+            fromid 252
+            toid 239
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 378
+         nseg 6
+         '<segment>'
+            fromid 258
+            toid 227
+         '</segment>'
+         '<segment>'
+            fromid 260
+            toid 258
+         '</segment>'
+         '<segment>'
+            fromid 597
+            toid 260
+         '</segment>'
+         '<segment>'
+            fromid 259
+            toid 597
+         '</segment>'
+         '<segment>'
+            fromid 263
+            toid 259
+         '</segment>'
+         '<segment>'
+            fromid 262
+            toid 263
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 615
+         nseg 4
+         '<segment>'
+            fromid 245
+            toid 262
+         '</segment>'
+         '<segment>'
+            fromid 245
+            toid 238
+         '</segment>'
+         '<segment>'
+            fromid 238
+            toid 235
+         '</segment>'
+         '<segment>'
+            fromid 235
+            toid 239
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 618
+         nseg 6
+         '<segment>'
+            fromid 252
+            toid 255
+         '</segment>'
+         '<segment>'
+            fromid 255
+            toid 249
+         '</segment>'
+         '<segment>'
+            fromid 249
+            toid 247
+         '</segment>'
+         '<segment>'
+            fromid 247
+            toid 248
+         '</segment>'
+         '<segment>'
+            fromid 248
+            toid 727
+         '</segment>'
+         '<segment>'
+            fromid 727
+            toid 178
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 381
+         nseg 5
+         '<segment>'
+            fromid 166
+            toid 714
+         '</segment>'
+         '<segment>'
+            fromid 714
+            toid 204
+         '</segment>'
+         '<segment>'
+            fromid 204
+            toid 212
+         '</segment>'
+         '<segment>'
+            fromid 212
+            toid 222
+         '</segment>'
+         '<segment>'
+            fromid 222
+            toid 227
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 358
+         nseg 8
+         '<segment>'
+            fromid 567
+            toid 157
+         '</segment>'
+         '<segment>'
+            fromid 178
+            toid 567
+         '</segment>'
+         '<segment>'
+            fromid 157
+            toid 142
+         '</segment>'
+         '<segment>'
+            fromid 142
+            toid 140
+         '</segment>'
+         '<segment>'
+            fromid 734
+            toid 150
+         '</segment>'
+         '<segment>'
+            fromid 140
+            toid 734
+         '</segment>'
+         '<segment>'
+            fromid 150
+            toid 715
+         '</segment>'
+         '<segment>'
+            fromid 715
+            toid 166
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 388
+      bodyname Electrode
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 398
+         ncofacets 1
+         '<cofacet>'
+            facet_id 30
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 391
+         nseg 7
+         '<segment>'
+            fromid 673
+            toid 674
+         '</segment>'
+         '<segment>'
+            fromid 674
+            toid 158
+         '</segment>'
+         '<segment>'
+            fromid 42
+            toid 673
+         '</segment>'
+         '<segment>'
+            fromid 48
+            toid 580
+         '</segment>'
+         '<segment>'
+            fromid 580
+            toid 42
+         '</segment>'
+         '<segment>'
+            fromid 171
+            toid 521
+         '</segment>'
+         '<segment>'
+            fromid 521
+            toid 48
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 390
+         nseg 1
+         '<segment>'
+            fromid 158
+            toid 117
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 389
+         nseg 9
+         '<segment>'
+            fromid 693
+            toid 78
+         '</segment>'
+         '<segment>'
+            fromid 692
+            toid 693
+         '</segment>'
+         '<segment>'
+            fromid 103
+            toid 692
+         '</segment>'
+         '<segment>'
+            fromid 116
+            toid 581
+         '</segment>'
+         '<segment>'
+            fromid 581
+            toid 582
+         '</segment>'
+         '<segment>'
+            fromid 582
+            toid 583
+         '</segment>'
+         '<segment>'
+            fromid 583
+            toid 103
+         '</segment>'
+         '<segment>'
+            fromid 117
+            toid 637
+         '</segment>'
+         '<segment>'
+            fromid 637
+            toid 116
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 392
+         nseg 1
+         '<segment>'
+            fromid 78
+            toid 171
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 405
+      bodyname Electrode_1
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 406
+         ncofacets 1
+         '<cofacet>'
+            facet_id 34
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 409
+         nseg 5
+         '<segment>'
+            fromid 149
+            toid 32
+         '</segment>'
+         '<segment>'
+            fromid 570
+            toid 49
+         '</segment>'
+         '<segment>'
+            fromid 32
+            toid 570
+         '</segment>'
+         '<segment>'
+            fromid 49
+            toid 519
+         '</segment>'
+         '<segment>'
+            fromid 519
+            toid 167
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 408
+         nseg 1
+         '<segment>'
+            fromid 124
+            toid 149
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 407
+         nseg 10
+         '<segment>'
+            fromid 662
+            toid 663
+         '</segment>'
+         '<segment>'
+            fromid 664
+            toid 143
+         '</segment>'
+         '<segment>'
+            fromid 113
+            toid 662
+         '</segment>'
+         '<segment>'
+            fromid 663
+            toid 664
+         '</segment>'
+         '<segment>'
+            fromid 143
+            toid 571
+         '</segment>'
+         '<segment>'
+            fromid 571
+            toid 572
+         '</segment>'
+         '<segment>'
+            fromid 572
+            toid 573
+         '</segment>'
+         '<segment>'
+            fromid 573
+            toid 123
+         '</segment>'
+         '<segment>'
+            fromid 123
+            toid 632
+         '</segment>'
+         '<segment>'
+            fromid 632
+            toid 124
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 410
+         nseg 1
+         '<segment>'
+            fromid 167
+            toid 113
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 417
+      bodyname Electrode_2
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 418
+         ncofacets 1
+         '<cofacet>'
+            facet_id 43
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 421
+         nseg 7
+         '<segment>'
+            fromid 148
+            toid 31
+         '</segment>'
+         '<segment>'
+            fromid 721
+            toid 722
+         '</segment>'
+         '<segment>'
+            fromid 31
+            toid 721
+         '</segment>'
+         '<segment>'
+            fromid 723
+            toid 46
+         '</segment>'
+         '<segment>'
+            fromid 722
+            toid 723
+         '</segment>'
+         '<segment>'
+            fromid 46
+            toid 523
+         '</segment>'
+         '<segment>'
+            fromid 523
+            toid 170
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 420
+         nseg 1
+         '<segment>'
+            fromid 115
+            toid 148
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 419
+         nseg 7
+         '<segment>'
+            fromid 694
+            toid 695
+         '</segment>'
+         '<segment>'
+            fromid 695
+            toid 104
+         '</segment>'
+         '<segment>'
+            fromid 77
+            toid 694
+         '</segment>'
+         '<segment>'
+            fromid 104
+            toid 578
+         '</segment>'
+         '<segment>'
+            fromid 578
+            toid 114
+         '</segment>'
+         '<segment>'
+            fromid 114
+            toid 634
+         '</segment>'
+         '<segment>'
+            fromid 634
+            toid 115
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 422
+         nseg 1
+         '<segment>'
+            fromid 170
+            toid 77
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 429
+      bodyname Electrode_3
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 430
+         ncofacets 1
+         '<cofacet>'
+            facet_id 44
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 433
+         nseg 7
+         '<segment>'
+            fromid 671
+            toid 672
+         '</segment>'
+         '<segment>'
+            fromid 44
+            toid 671
+         '</segment>'
+         '<segment>'
+            fromid 672
+            toid 159
+         '</segment>'
+         '<segment>'
+            fromid 574
+            toid 44
+         '</segment>'
+         '<segment>'
+            fromid 51
+            toid 574
+         '</segment>'
+         '<segment>'
+            fromid 168
+            toid 518
+         '</segment>'
+         '<segment>'
+            fromid 518
+            toid 51
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 432
+         nseg 1
+         '<segment>'
+            fromid 159
+            toid 126
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 431
+         nseg 10
+         '<segment>'
+            fromid 659
+            toid 660
+         '</segment>'
+         '<segment>'
+            fromid 660
+            toid 661
+         '</segment>'
+         '<segment>'
+            fromid 144
+            toid 659
+         '</segment>'
+         '<segment>'
+            fromid 661
+            toid 109
+         '</segment>'
+         '<segment>'
+            fromid 125
+            toid 575
+         '</segment>'
+         '<segment>'
+            fromid 575
+            toid 576
+         '</segment>'
+         '<segment>'
+            fromid 576
+            toid 577
+         '</segment>'
+         '<segment>'
+            fromid 577
+            toid 144
+         '</segment>'
+         '<segment>'
+            fromid 126
+            toid 636
+         '</segment>'
+         '<segment>'
+            fromid 636
+            toid 125
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 434
+         nseg 1
+         '<segment>'
+            fromid 109
+            toid 168
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 514
+      bodyname CavMir
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 524
+         ncofacets 1
+         '<cofacet>'
+            facet_id 46
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 517
+         nseg 1
+         '<segment>'
+            fromid 321
+            toid 317
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 516
+         nseg 2
+         '<segment>'
+            fromid 315
+            toid 377
+         '</segment>'
+         '<segment>'
+            fromid 377
+            toid 321
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 515
+         nseg 1
+         '<segment>'
+            fromid 316
+            toid 315
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 518
+         nseg 2
+         '<segment>'
+            fromid 386
+            toid 316
+         '</segment>'
+         '<segment>'
+            fromid 317
+            toid 386
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 548
+      bodyname CavMir_1
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 549
+         ncofacets 1
+         '<cofacet>'
+            facet_id 47
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 552
+         nseg 1
+         '<segment>'
+            fromid 320
+            toid 318
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 551
+         nseg 2
+         '<segment>'
+            fromid 320
+            toid 388
+         '</segment>'
+         '<segment>'
+            fromid 388
+            toid 314
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 550
+         nseg 1
+         '<segment>'
+            fromid 314
+            toid 319
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 553
+         nseg 2
+         '<segment>'
+            fromid 319
+            toid 387
+         '</segment>'
+         '<segment>'
+            fromid 387
+            toid 318
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 563
+      bodyname VibIsoStage2
+      sheet_body 1
+      nfaces 2
+      nedges 8
+      nmodelverts 0
+      '<face>'
+         face_id 624
+         ncofacets 1
+         '<cofacet>'
+            facet_id 35
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<face>'
+         face_id 625
+         ncofacets 1
+         '<cofacet>'
+            facet_id 28
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 627
+         nseg 1
+         '<segment>'
+            fromid 306
+            toid 312
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 566
+         nseg 1
+         '<segment>'
+            fromid 175
+            toid 172
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 629
+         nseg 6
+         '<segment>'
+            fromid 312
+            toid 311
+         '</segment>'
+         '<segment>'
+            fromid 311
+            toid 309
+         '</segment>'
+         '<segment>'
+            fromid 309
+            toid 414
+         '</segment>'
+         '<segment>'
+            fromid 414
+            toid 226
+         '</segment>'
+         '<segment>'
+            fromid 191
+            toid 226
+         '</segment>'
+         '<segment>'
+            fromid 172
+            toid 191
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 630
+         nseg 4
+         '<segment>'
+            fromid 308
+            toid 175
+         '</segment>'
+         '<segment>'
+            fromid 307
+            toid 308
+         '</segment>'
+         '<segment>'
+            fromid 305
+            toid 307
+         '</segment>'
+         '<segment>'
+            fromid 306
+            toid 305
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 626
+         nseg 1
+         '<segment>'
+            fromid 254
+            toid 252
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 628
+         nseg 6
+         '<segment>'
+            fromid 180
+            toid 173
+         '</segment>'
+         '<segment>'
+            fromid 225
+            toid 180
+         '</segment>'
+         '<segment>'
+            fromid 225
+            toid 250
+         '</segment>'
+         '<segment>'
+            fromid 250
+            toid 393
+         '</segment>'
+         '<segment>'
+            fromid 393
+            toid 251
+         '</segment>'
+         '<segment>'
+            fromid 251
+            toid 254
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 564
+         nseg 1
+         '<segment>'
+            fromid 173
+            toid 178
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 631
+         nseg 6
+         '<segment>'
+            fromid 252
+            toid 255
+         '</segment>'
+         '<segment>'
+            fromid 255
+            toid 249
+         '</segment>'
+         '<segment>'
+            fromid 249
+            toid 247
+         '</segment>'
+         '<segment>'
+            fromid 247
+            toid 248
+         '</segment>'
+         '<segment>'
+            fromid 248
+            toid 727
+         '</segment>'
+         '<segment>'
+            fromid 727
+            toid 178
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 575
+      bodyname Rectangle12
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 585
+         ncofacets 1
+         '<cofacet>'
+            facet_id 26
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 578
+         nseg 26
+         '<segment>'
+            fromid 87
+            toid 139
+         '</segment>'
+         '<segment>'
+            fromid 139
+            toid 792
+         '</segment>'
+         '<segment>'
+            fromid 792
+            toid 102
+         '</segment>'
+         '<segment>'
+            fromid 102
+            toid 98
+         '</segment>'
+         '<segment>'
+            fromid 98
+            toid 133
+         '</segment>'
+         '<segment>'
+            fromid 133
+            toid 199
+         '</segment>'
+         '<segment>'
+            fromid 199
+            toid 201
+         '</segment>'
+         '<segment>'
+            fromid 201
+            toid 213
+         '</segment>'
+         '<segment>'
+            fromid 213
+            toid 216
+         '</segment>'
+         '<segment>'
+            fromid 216
+            toid 295
+         '</segment>'
+         '<segment>'
+            fromid 295
+            toid 286
+         '</segment>'
+         '<segment>'
+            fromid 286
+            toid 273
+         '</segment>'
+         '<segment>'
+            fromid 273
+            toid 274
+         '</segment>'
+         '<segment>'
+            fromid 274
+            toid 276
+         '</segment>'
+         '<segment>'
+            fromid 276
+            toid 283
+         '</segment>'
+         '<segment>'
+            fromid 283
+            toid 224
+         '</segment>'
+         '<segment>'
+            fromid 224
+            toid 221
+         '</segment>'
+         '<segment>'
+            fromid 221
+            toid 211
+         '</segment>'
+         '<segment>'
+            fromid 211
+            toid 203
+         '</segment>'
+         '<segment>'
+            fromid 203
+            toid 205
+         '</segment>'
+         '<segment>'
+            fromid 205
+            toid 128
+         '</segment>'
+         '<segment>'
+            fromid 128
+            toid 96
+         '</segment>'
+         '<segment>'
+            fromid 96
+            toid 93
+         '</segment>'
+         '<segment>'
+            fromid 93
+            toid 782
+         '</segment>'
+         '<segment>'
+            fromid 782
+            toid 94
+         '</segment>'
+         '<segment>'
+            fromid 94
+            toid 165
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 577
+         nseg 13
+         '<segment>'
+            fromid 164
+            toid 71
+         '</segment>'
+         '<segment>'
+            fromid 71
+            toid 160
+         '</segment>'
+         '<segment>'
+            fromid 160
+            toid 784
+         '</segment>'
+         '<segment>'
+            fromid 784
+            toid 54
+         '</segment>'
+         '<segment>'
+            fromid 54
+            toid 90
+         '</segment>'
+         '<segment>'
+            fromid 90
+            toid 13
+         '</segment>'
+         '<segment>'
+            fromid 718
+            toid 12
+         '</segment>'
+         '<segment>'
+            fromid 13
+            toid 718
+         '</segment>'
+         '<segment>'
+            fromid 12
+            toid 85
+         '</segment>'
+         '<segment>'
+            fromid 85
+            toid 751
+         '</segment>'
+         '<segment>'
+            fromid 751
+            toid 86
+         '</segment>'
+         '<segment>'
+            fromid 86
+            toid 553
+         '</segment>'
+         '<segment>'
+            fromid 553
+            toid 87
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 576
+         nseg 25
+         '<segment>'
+            fromid 82
+            toid 129
+         '</segment>'
+         '<segment>'
+            fromid 129
+            toid 791
+         '</segment>'
+         '<segment>'
+            fromid 791
+            toid 80
+         '</segment>'
+         '<segment>'
+            fromid 80
+            toid 50
+         '</segment>'
+         '<segment>'
+            fromid 50
+            toid 21
+         '</segment>'
+         '<segment>'
+            fromid 21
+            toid 26
+         '</segment>'
+         '<segment>'
+            fromid 26
+            toid 207
+         '</segment>'
+         '<segment>'
+            fromid 207
+            toid 215
+         '</segment>'
+         '<segment>'
+            fromid 215
+            toid 220
+         '</segment>'
+         '<segment>'
+            fromid 220
+            toid 351
+         '</segment>'
+         '<segment>'
+            fromid 351
+            toid 345
+         '</segment>'
+         '<segment>'
+            fromid 345
+            toid 336
+         '</segment>'
+         '<segment>'
+            fromid 336
+            toid 337
+         '</segment>'
+         '<segment>'
+            fromid 337
+            toid 335
+         '</segment>'
+         '<segment>'
+            fromid 335
+            toid 325
+         '</segment>'
+         '<segment>'
+            fromid 325
+            toid 223
+         '</segment>'
+         '<segment>'
+            fromid 223
+            toid 209
+         '</segment>'
+         '<segment>'
+            fromid 209
+            toid 208
+         '</segment>'
+         '<segment>'
+            fromid 208
+            toid 25
+         '</segment>'
+         '<segment>'
+            fromid 25
+            toid 18
+         '</segment>'
+         '<segment>'
+            fromid 18
+            toid 52
+         '</segment>'
+         '<segment>'
+            fromid 52
+            toid 72
+         '</segment>'
+         '<segment>'
+            fromid 776
+            toid 89
+         '</segment>'
+         '<segment>'
+            fromid 72
+            toid 776
+         '</segment>'
+         '<segment>'
+            fromid 89
+            toid 164
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 579
+         nseg 13
+         '<segment>'
+            fromid 165
+            toid 76
+         '</segment>'
+         '<segment>'
+            fromid 76
+            toid 161
+         '</segment>'
+         '<segment>'
+            fromid 161
+            toid 785
+         '</segment>'
+         '<segment>'
+            fromid 785
+            toid 56
+         '</segment>'
+         '<segment>'
+            fromid 56
+            toid 91
+         '</segment>'
+         '<segment>'
+            fromid 91
+            toid 14
+         '</segment>'
+         '<segment>'
+            fromid 14
+            toid 719
+         '</segment>'
+         '<segment>'
+            fromid 719
+            toid 10
+         '</segment>'
+         '<segment>'
+            fromid 10
+            toid 84
+         '</segment>'
+         '<segment>'
+            fromid 84
+            toid 750
+         '</segment>'
+         '<segment>'
+            fromid 750
+            toid 81
+         '</segment>'
+         '<segment>'
+            fromid 81
+            toid 551
+         '</segment>'
+         '<segment>'
+            fromid 551
+            toid 82
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 637
+      bodyname CopperBox1
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 647
+         ncofacets 1
+         '<cofacet>'
+            facet_id 38
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 640
+         nseg 3
+         '<segment>'
+            fromid 225
+            toid 250
+         '</segment>'
+         '<segment>'
+            fromid 250
+            toid 393
+         '</segment>'
+         '<segment>'
+            fromid 393
+            toid 251
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 639
+         nseg 1
+         '<segment>'
+            fromid 182
+            toid 225
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 638
+         nseg 3
+         '<segment>'
+            fromid 321
+            toid 317
+         '</segment>'
+         '<segment>'
+            fromid 370
+            toid 182
+         '</segment>'
+         '<segment>'
+            fromid 321
+            toid 370
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 641
+         nseg 1
+         '<segment>'
+            fromid 251
+            toid 317
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 651
+      bodyname CopperBox2
+      sheet_body 1
+      nfaces 1
+      nedges 4
+      nmodelverts 0
+      '<face>'
+         face_id 652
+         ncofacets 1
+         '<cofacet>'
+            facet_id 48
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 655
+         nseg 3
+         '<segment>'
+            fromid 309
+            toid 414
+         '</segment>'
+         '<segment>'
+            fromid 414
+            toid 226
+         '</segment>'
+         '<segment>'
+            fromid 311
+            toid 309
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 654
+         nseg 1
+         '<segment>'
+            fromid 226
+            toid 189
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 653
+         nseg 3
+         '<segment>'
+            fromid 320
+            toid 318
+         '</segment>'
+         '<segment>'
+            fromid 412
+            toid 320
+         '</segment>'
+         '<segment>'
+            fromid 189
+            toid 412
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 656
+         nseg 1
+         '<segment>'
+            fromid 318
+            toid 311
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 694
+      bodyname BotBucketMetal_1
+      sheet_body 1
+      nfaces 2
+      nedges 12
+      nmodelverts 0
+      '<face>'
+         face_id 713
+         ncofacets 1
+         '<cofacet>'
+            facet_id 45
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<face>'
+         face_id 714
+         ncofacets 1
+         '<cofacet>'
+            facet_id 33
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 720
+         nseg 8
+         '<segment>'
+            fromid 293
+            toid 297
+         '</segment>'
+         '<segment>'
+            fromid 285
+            toid 293
+         '</segment>'
+         '<segment>'
+            fromid 270
+            toid 285
+         '</segment>'
+         '<segment>'
+            fromid 280
+            toid 588
+         '</segment>'
+         '<segment>'
+            fromid 588
+            toid 270
+         '</segment>'
+         '<segment>'
+            fromid 288
+            toid 599
+         '</segment>'
+         '<segment>'
+            fromid 599
+            toid 280
+         '</segment>'
+         '<segment>'
+            fromid 283
+            toid 288
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 721
+         nseg 1
+         '<segment>'
+            fromid 297
+            toid 241
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 722
+         nseg 1
+         '<segment>'
+            fromid 241
+            toid 245
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 723
+         nseg 1
+         '<segment>'
+            fromid 245
+            toid 262
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 724
+         nseg 7
+         '<segment>'
+            fromid 262
+            toid 263
+         '</segment>'
+         '<segment>'
+            fromid 263
+            toid 259
+         '</segment>'
+         '<segment>'
+            fromid 597
+            toid 260
+         '</segment>'
+         '<segment>'
+            fromid 259
+            toid 597
+         '</segment>'
+         '<segment>'
+            fromid 260
+            toid 258
+         '</segment>'
+         '<segment>'
+            fromid 258
+            toid 227
+         '</segment>'
+         '<segment>'
+            fromid 227
+            toid 224
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 726
+         nseg 1
+         '<segment>'
+            fromid 283
+            toid 224
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 715
+         nseg 7
+         '<segment>'
+            fromid 216
+            toid 228
+         '</segment>'
+         '<segment>'
+            fromid 228
+            toid 300
+         '</segment>'
+         '<segment>'
+            fromid 300
+            toid 589
+         '</segment>'
+         '<segment>'
+            fromid 589
+            toid 302
+         '</segment>'
+         '<segment>'
+            fromid 302
+            toid 301
+         '</segment>'
+         '<segment>'
+            fromid 301
+            toid 303
+         '</segment>'
+         '<segment>'
+            fromid 303
+            toid 304
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 716
+         nseg 1
+         '<segment>'
+            fromid 304
+            toid 246
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 717
+         nseg 1
+         '<segment>'
+            fromid 246
+            toid 244
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 718
+         nseg 1
+         '<segment>'
+            fromid 244
+            toid 296
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 719
+         nseg 8
+         '<segment>'
+            fromid 287
+            toid 295
+         '</segment>'
+         '<segment>'
+            fromid 279
+            toid 600
+         '</segment>'
+         '<segment>'
+            fromid 600
+            toid 287
+         '</segment>'
+         '<segment>'
+            fromid 267
+            toid 279
+         '</segment>'
+         '<segment>'
+            fromid 284
+            toid 598
+         '</segment>'
+         '<segment>'
+            fromid 598
+            toid 267
+         '</segment>'
+         '<segment>'
+            fromid 294
+            toid 284
+         '</segment>'
+         '<segment>'
+            fromid 296
+            toid 294
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 725
+         nseg 1
+         '<segment>'
+            fromid 216
+            toid 295
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<body>'
+      bodyid 1153
+      bodyname Rectangle16
+      sheet_body 1
+      nfaces 1
+      nedges 12
+      nmodelverts 0
+      '<face>'
+         face_id 1163
+         ncofacets 1
+         '<cofacet>'
+            facet_id 36
+            order 2
+         '</cofacet>'
+      '</face>'
+      '<edge>'
+         edge_id 1347
+         nseg 3
+         '<segment>'
+            fromid 318
+            toid 311
+         '</segment>'
+         '<segment>'
+            fromid 319
+            toid 387
+         '</segment>'
+         '<segment>'
+            fromid 387
+            toid 318
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1348
+         nseg 2
+         '<segment>'
+            fromid 412
+            toid 320
+         '</segment>'
+         '<segment>'
+            fromid 189
+            toid 412
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1349
+         nseg 2
+         '<segment>'
+            fromid 320
+            toid 388
+         '</segment>'
+         '<segment>'
+            fromid 388
+            toid 314
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1350
+         nseg 1
+         '<segment>'
+            fromid 314
+            toid 319
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1351
+         nseg 3
+         '<segment>'
+            fromid 251
+            toid 317
+         '</segment>'
+         '<segment>'
+            fromid 386
+            toid 316
+         '</segment>'
+         '<segment>'
+            fromid 317
+            toid 386
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1352
+         nseg 1
+         '<segment>'
+            fromid 316
+            toid 315
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1353
+         nseg 2
+         '<segment>'
+            fromid 315
+            toid 377
+         '</segment>'
+         '<segment>'
+            fromid 377
+            toid 321
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1354
+         nseg 2
+         '<segment>'
+            fromid 370
+            toid 182
+         '</segment>'
+         '<segment>'
+            fromid 321
+            toid 370
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1156
+         nseg 14
+         '<segment>'
+            fromid 364
+            toid 425
+         '</segment>'
+         '<segment>'
+            fromid 425
+            toid 196
+         '</segment>'
+         '<segment>'
+            fromid 421
+            toid 364
+         '</segment>'
+         '<segment>'
+            fromid 187
+            toid 421
+         '</segment>'
+         '<segment>'
+            fromid 354
+            toid 407
+         '</segment>'
+         '<segment>'
+            fromid 196
+            toid 439
+         '</segment>'
+         '<segment>'
+            fromid 355
+            toid 437
+         '</segment>'
+         '<segment>'
+            fromid 407
+            toid 355
+         '</segment>'
+         '<segment>'
+            fromid 437
+            toid 198
+         '</segment>'
+         '<segment>'
+            fromid 439
+            toid 354
+         '</segment>'
+         '<segment>'
+            fromid 423
+            toid 361
+         '</segment>'
+         '<segment>'
+            fromid 361
+            toid 418
+         '</segment>'
+         '<segment>'
+            fromid 198
+            toid 423
+         '</segment>'
+         '<segment>'
+            fromid 418
+            toid 192
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1155
+         nseg 4
+         '<segment>'
+            fromid 189
+            toid 403
+         '</segment>'
+         '<segment>'
+            fromid 358
+            toid 406
+         '</segment>'
+         '<segment>'
+            fromid 406
+            toid 187
+         '</segment>'
+         '<segment>'
+            fromid 403
+            toid 358
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1154
+         nseg 6
+         '<segment>'
+            fromid 251
+            toid 254
+         '</segment>'
+         '<segment>'
+            fromid 383
+            toid 254
+         '</segment>'
+         '<segment>'
+            fromid 356
+            toid 383
+         '</segment>'
+         '<segment>'
+            fromid 312
+            toid 385
+         '</segment>'
+         '<segment>'
+            fromid 385
+            toid 356
+         '</segment>'
+         '<segment>'
+            fromid 312
+            toid 311
+         '</segment>'
+      '</edge>'
+      '<edge>'
+         edge_id 1157
+         nseg 4
+         '<segment>'
+            fromid 357
+            toid 389
+         '</segment>'
+         '<segment>'
+            fromid 192
+            toid 400
+         '</segment>'
+         '<segment>'
+            fromid 400
+            toid 357
+         '</segment>'
+         '<segment>'
+            fromid 389
+            toid 182
+         '</segment>'
+      '</edge>'
+      '<vertices>'
+      '</vertices>'
+   '</body>'
+   '<facet_face_map>'
+      '<entry>'
+         facet_id 26
+         face_id 585
+      '</entry>'
+      '<entry>'
+         facet_id 27
+         face_id 155
+      '</entry>'
+      '<entry>'
+         facet_id 28
+         face_id 625
+      '</entry>'
+      '<entry>'
+         facet_id 29
+         face_id 612
+      '</entry>'
+      '<entry>'
+         facet_id 30
+         face_id 398
+      '</entry>'
+      '<entry>'
+         facet_id 32
+         face_id 611
+      '</entry>'
+      '<entry>'
+         facet_id 33
+         face_id 714
+      '</entry>'
+      '<entry>'
+         facet_id 34
+         face_id 406
+      '</entry>'
+      '<entry>'
+         facet_id 35
+         face_id 624
+      '</entry>'
+      '<entry>'
+         facet_id 36
+         face_id 1163
+      '</entry>'
+      '<entry>'
+         facet_id 37
+         face_id 169
+      '</entry>'
+      '<entry>'
+         facet_id 38
+         face_id 647
+      '</entry>'
+      '<entry>'
+         facet_id 41
+         face_id 170
+      '</entry>'
+      '<entry>'
+         facet_id 42
+         face_id 143
+      '</entry>'
+      '<entry>'
+         facet_id 43
+         face_id 418
+      '</entry>'
+      '<entry>'
+         facet_id 44
+         face_id 430
+      '</entry>'
+      '<entry>'
+         facet_id 45
+         face_id 713
+      '</entry>'
+      '<entry>'
+         facet_id 46
+         face_id 524
+      '</entry>'
+      '<entry>'
+         facet_id 47
+         face_id 549
+      '</entry>'
+      '<entry>'
+         facet_id 48
+         face_id 652
+      '</entry>'
+   '</facet_face_map>'
+'</model>'
