@@ -1,20 +1,114 @@
 $begin '$base_index$'
   $begin 'properties'
     all_levels=000000000000
-    time(year=000000002026, month=000000000012, day=000000000014, hour=000000000013, min=000000000040, sec=000000000038)
+    time(year=000000002026, month=000000000012, day=000000000017, hour=000000000017, min=000000000041, sec=000000000032)
     version=000000000000
   $end 'properties'
   $begin '$base_index$'
-    $index$(pos=000000004329, lin=000000000135, lvl=000000000000)
+    $index$(pos=000000005589, lin=000000000143, lvl=000000000000)
   $end '$base_index$'
 $end '$base_index$'
+$begin 'SolutionBlock409'
+	SolutionName='LastAdaptive'
+	SolutionID=109
+	V=2407
+	$begin 'States'
+		F(VID=2214, Ver=2407)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'Fields'
+		IDDblMap(151, -1)
+		$begin 'DataMap'
+			VID=2214
+			Ver=2407
+			Field(DblID=151, Dir='DV2214_SOL109_V2407.Field151/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock409'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=107, Instance=\'$boundsize=\\\'8.6999999999999993in\\\' $ElectrodeLen=\\\'2in\\\' $ElectrodeWid=\\\'0.10000000000000001in\\\' boundSize=\\\'15in\\\' ElectrodeLen=\\\'1.4999999999999998in\\\'\', Solution=-3, VersionID=2407)'='SolutionBlock411'
+	'SolutionKey(SimSetup=107, Instance=\'SetupDefinition\', Solution=-1, VersionID=2407)'='SolutionBlock410'
+	'SolutionKey(SimSetup=107, Instance=\'SolutionDefinition\', Solution=108, VersionID=2407)'='SolutionBlock408'
+	'SolutionKey(SimSetup=107, Instance=\'SolutionDefinition\', Solution=109, VersionID=2407)'='SolutionBlock409'
+$end 'BlockMapName'
+$begin 'SolutionBlock408'
+	SolutionName='AdaptivePass'
+	SolutionID=108
+	V=2407
+	$begin 'States'
+		F(VID=2214, Ver=2407)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies()
+		SolutionType=1
+		CenterFreq=0
+	$end 'Definition'
+	$begin 'NFSP'
+		$begin 'SubData'
+			ID=10
+			NFSP(VID=2214, Ver=2407, File='DV2214_SOL108_NFSP10_V2407.sd')
+		$end 'SubData'
+	$end 'NFSP'
+$end 'SolutionBlock408'
+$begin 'SolutionBlock410'
+	SimSetupID=107
+	SimSetupName='Setup1'
+	VersionID=2407
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		IDDblMap(149, 1, 152, 2, 153, 3, 1406, 4, 1711, 5)
+		$begin 'DataMap'
+			VID=2214
+			Ver=2407
+			M(DblID=1406, Dir='DV2214_S107_V2407.cmesh1406/')
+			M(DblID=1711, Dir='DV2214_S107_V2407.cmesh1711/')
+		$end 'DataMap'
+	$end 'CurrMeshes'
+	$begin 'MeshOps'
+		OPS(VID=2214, Ver=2407, ID=2)
+	$end 'MeshOps'
+	$begin 'LastPassNumbers'
+		LP(VID=2214, Ver=2407, P=4)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=2214, Ver=2407, File='DV2214_S107_V2407.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=2214, Ver=2407, Dir='DV2214_S107_MI0_V2407.sd/')
+		$end 'SubData'
+	$end 'MI'
+	$begin 'MeshGeomInfo'
+		MGI(VID=2214, Ver=2407, Dir='DV2214_S107_V2407_MGI/')
+	$end 'MeshGeomInfo'
+$end 'SolutionBlock410'
+$begin 'SolutionBlock411'
+	ConvSetupName='eConv'
+	MaxPasses='10'
+	MinPasses='2'
+	ConvTarget='(1, 1)'
+	ConvTargetConsecPasses='N/A'
+	ConvCurrentConsecPasses='N/A'
+	c(tri=665, te=1.297769482926784e-10, p=1, ee=6.180689050912243, de_ee='(6.1807, N/A)')
+	c(tri=914, te=1.363107594928408e-10, p=2, ee=2.354415735130379, de=5.034646973996564, de_ee='(2.3544, 5.0346)')
+	c(tri=1244, te=1.425293958791766e-10, p=3, ee=2.067621242577446, de=4.562102367760941, de_ee='(2.0676, 4.5621)')
+	c(tri=1619, te=1.565973524666838e-10, p=4, ee=2.635090093887465, de=9.870214141251763, de_ee='(2.6351, 9.8702)')
+$end 'SolutionBlock411'
 $begin 'SolutionBlock1'
 	ProductName='Maxwell 2D'
 	CircuitName='WithCavityMirror'
-	VersionID=1717
+	VersionID=2407
 	PostProcess=false
 	LossLess=true
-	NextUniqueID=1802
+	NextUniqueID=2447
 	MoveBackwards=false
 	$begin 'VariationIDs'
 		Map(V='', ID=110)
@@ -22,7 +116,13 @@ $begin 'SolutionBlock1'
 		Map(V='$boundsize=\'15in\' boundSize=\'15in\'', ID=301)
 		Map(V='$boundsize=\'20in\' boundSize=\'15in\'', ID=261)
 		Map(V='$boundsize=\'7in\' boundSize=\'15in\'', ID=566)
+		Map(V='$boundsize=\'8.6999999999999993in\' $ElectrodeLen=\'1.4999999999999998in\' boundSize=\'15in\' ElectrodeLen=\'1.4999999999999998in\'', ID=2065)
+		Map(V='$boundsize=\'8.6999999999999993in\' $ElectrodeLen=\'2.9999999999999996in\' boundSize=\'15in\' ElectrodeLen=\'1.4999999999999998in\'', ID=2188)
+		Map(V='$boundsize=\'8.6999999999999993in\' $ElectrodeLen=\'2in\' $ElectrodeWid=\'0.10000000000000001fm\' boundSize=\'15in\' ElectrodeLen=\'1.4999999999999998in\'', ID=2213)
+		Map(V='$boundsize=\'8.6999999999999993in\' $ElectrodeLen=\'2in\' $ElectrodeWid=\'0.10000000000000001in\' boundSize=\'15in\' ElectrodeLen=\'1.4999999999999998in\'', ID=2214)
+		Map(V='$boundsize=\'8.6999999999999993in\' $ElectrodeLen=\'2in\' boundSize=\'15in\' ElectrodeLen=\'1.4999999999999998in\'', ID=2072)
 		Map(V='$boundsize=\'8.6999999999999993in\' boundSize=\'15in\'', ID=620)
+		Map(V='$boundsize=\'8.6999999999999993in\' boundSize=\'15in\' ElectrodeLen=\'1.4999999999999998in\'', ID=2058)
 		Map(V='$boundsize=\'8in\' boundSize=\'15in\'', ID=578)
 		Map(V='boundSize=\'10in\'', ID=206)
 		Map(V='boundSize=\'14in\'', ID=259)
@@ -36,107 +136,15 @@ $begin 'SolutionBlock1'
 	$begin 'LinkedDataList'
 	$end 'LinkedDataList'
 	$begin 'InitialMeshes'
-		M(VID=620, Ver=1717, Dir='DV620_V1717.imesh/')
+		M(VID=2214, Ver=2407, Dir='DV2214_V2407.imesh/')
 	$end 'InitialMeshes'
 	$begin 'MI'
 		$begin 'SubData'
 			ID=0
-			MI(VID=620, Ver=1717, Dir='DV620_MI0_V1717.sd/')
+			MI(VID=2214, Ver=2407, Dir='DV2214_MI0_V2407.sd/')
 		$end 'SubData'
 	$end 'MI'
 $end 'SolutionBlock1'
-$begin 'BlockMapName'
-	FileHeader='SolutionBlock1'
-	'SolutionKey(SimSetup=107, Instance=\'$boundsize=\\\'8.6999999999999993in\\\' boundSize=\\\'15in\\\'\', Solution=-3, VersionID=1717)'='SolutionBlock252'
-	'SolutionKey(SimSetup=107, Instance=\'SetupDefinition\', Solution=-1, VersionID=1717)'='SolutionBlock251'
-	'SolutionKey(SimSetup=107, Instance=\'SolutionDefinition\', Solution=108, VersionID=1717)'='SolutionBlock249'
-	'SolutionKey(SimSetup=107, Instance=\'SolutionDefinition\', Solution=109, VersionID=1717)'='SolutionBlock250'
-$end 'BlockMapName'
-$begin 'SolutionBlock249'
-	SolutionName='AdaptivePass'
-	SolutionID=108
-	V=1717
-	$begin 'States'
-		F(VID=620, Ver=1717)
-	$end 'States'
-	$begin 'Definition'
-		SamplingInterpolation=false
-		Frequencies()
-		SolutionType=1
-		CenterFreq=0
-	$end 'Definition'
-	$begin 'NFSP'
-		$begin 'SubData'
-			ID=10
-			NFSP(VID=620, Ver=1717, File='DV620_SOL108_NFSP10_V1717.sd')
-		$end 'SubData'
-	$end 'NFSP'
-$end 'SolutionBlock249'
-$begin 'SolutionBlock250'
-	SolutionName='LastAdaptive'
-	SolutionID=109
-	V=1717
-	$begin 'States'
-		F(VID=620, Ver=1717)
-	$end 'States'
-	$begin 'Definition'
-		SamplingInterpolation=false
-		Frequencies()
-		SolutionType=1
-		CenterFreq=0
-	$end 'Definition'
-	$begin 'Fields'
-		IDDblMap(151, -1)
-		$begin 'DataMap'
-			VID=620
-			Ver=1717
-			Field(DblID=151, Dir='DV620_SOL109_V1717.Field151/')
-		$end 'DataMap'
-	$end 'Fields'
-$end 'SolutionBlock250'
-$begin 'SolutionBlock251'
-	SimSetupID=107
-	SimSetupName='Setup1'
-	VersionID=1717
-	SolveSetupID=0
-	$begin 'CurrMeshes'
-		IDDblMap(149, 1, 152, 2, 153, 3, 1406, 4, 1711, 5)
-		$begin 'DataMap'
-			VID=620
-			Ver=1717
-			M(DblID=152, Dir='DV620_S107_V1717.cmesh152/')
-			M(DblID=153, Dir='DV620_S107_V1717.cmesh153/')
-		$end 'DataMap'
-	$end 'CurrMeshes'
-	$begin 'MeshOps'
-		OPS(VID=620, Ver=1717, ID=2)
-	$end 'MeshOps'
-	$begin 'LastPassNumbers'
-		LP(VID=620, Ver=1717, P=2)
-	$end 'LastPassNumbers'
-	$begin 'Profiles'
-		P(VID=620, Ver=1717, File='DV620_S107_V1717.profile')
-	$end 'Profiles'
-	$begin 'MI'
-		$begin 'SubData'
-			ID=0
-			MI(VID=620, Ver=1717, Dir='DV620_S107_MI0_V1717.sd/')
-		$end 'SubData'
-	$end 'MI'
-	$begin 'MeshGeomInfo'
-		MGI(VID=620, Ver=1717, Dir='DV620_S107_V1717_MGI/')
-	$end 'MeshGeomInfo'
-$end 'SolutionBlock251'
-$begin 'SolutionBlock252'
-	ConvSetupName='eConv'
-	MaxPasses='10'
-	MinPasses='2'
-	ConvTarget='(1, 1)'
-	ConvTargetConsecPasses='N/A'
-	ConvCurrentConsecPasses='N/A'
-	c(tri=839, p=1, de_ee='(0.83509, N/A)', ee=0.8350900818642414, te=8.003334671721724e-11)
-	c(tri=1157, p=2, de_ee='(0.40303, 0.61849)', de=0.6184936126198709, ee=0.4030314835134229, te=7.953834557980533e-11)
-$end 'SolutionBlock252'
 $begin 'OptimetricsResults'
 $end 'OptimetricsResults'
 $begin 'ResponseSurfaceCache'
@@ -144,15 +152,15 @@ $begin 'ResponseSurfaceCache'
 $end 'ResponseSurfaceCache'
 $begin '$index$'
 	$begin '$index$'
-		ResponseSurfaceCache(pos=4247, lin=132, lvl=0)
-		BlockMapName(pos=1557, lin=38, lvl=0)
-		SolutionBlock249(pos=2111, lin=45, lvl=0)
-		SolutionBlock250(pos=2524, lin=65, lvl=0)
-		SolutionBlock251(pos=2967, lin=87, lvl=0)
-		SolutionBlock1(pos=370, lin=1, lvl=0)
-		SolutionBlock252(pos=3799, lin=120, lvl=0)
-		OptimetricsResults(pos=4193, lin=130, lvl=0)
+		ResponseSurfaceCache(pos=5507, lin=140, lvl=0)
+		BlockMapName(pos=816, lin=23, lvl=0)
+		SolutionBlock411(pos=2745, lin=83, lvl=0)
+		SolutionBlock408(pos=1482, lin=30, lvl=0)
+		SolutionBlock409(pos=370, lin=1, lvl=0)
+		SolutionBlock410(pos=1898, lin=50, lvl=0)
+		SolutionBlock1(pos=3360, lin=95, lvl=0)
+		OptimetricsResults(pos=5453, lin=138, lvl=0)
 		$base_index$(pos=0, lin=1, lvl=0)
-		$index$(pos=4329, lin=135, lvl=0)
+		$index$(pos=5589, lin=143, lvl=0)
 	$end '$index$'
 $end '$index$'

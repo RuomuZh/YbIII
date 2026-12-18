@@ -36,19 +36,6 @@ $begin 'SimValueCache'
 			$end 'ContextMap'
 			$begin 'ContextMap'
 				SolutionID=109
-				$begin 'VersionMap'
-					$begin 'ReportTypeSolnDef'
-						ReportType=9
-						SimValueContext(0, 0, 2, 0, false, false, 1366, 1, 0, 1, 1, '', 0, 0, 'PC', false, '101')
-					$end 'ReportTypeSolnDef'
-					$begin 'MajorVVMap'
-						VersionID=1717
-						$begin 'MinorVVMap'
-							MajorVariation='$boundsize=\'8.6999999999999993in\' boundSize=\'15in\''
-							MinorCacheFile='min250913224179702645685.tmp'
-						$end 'MinorVVMap'
-					$end 'MajorVVMap'
-				$end 'VersionMap'
 			$end 'ContextMap'
 		$end 'SolutionMap'
 	$end 'DesignMap'

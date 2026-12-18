@@ -1,7 +1,10 @@
 $begin 'CacheDataVersion'
-	DataVersion=31
+	DataVersion=-1
 $end 'CacheDataVersion'
 $begin 'VariableValues'
 	$boundsize='8.7in'
 	boundSize='15in'
+	ElectrodeLen='1.5in'
+	$ElectrodeLen='2in'
+	$ElectrodeWid='0.1in'
 $end 'VariableValues'
