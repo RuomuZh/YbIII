@@ -1,4 +1,4 @@
-## 1. MOT temperature (`rz_3DMOTCoil_test/Bare3DMOT_EnsembleTemperature_12_14_26.ipynb`)
+## 1. MOT temperature (`rz_Bare3DMOT_EnsembleTemperature_12_14_26\Bare3DMOT_EnsembleTemperature_12_14_26.ipynb`)
 
 The same setup (two cells, unchanged) is followed by a markdown cell, a helper cell, and three simulations.
 

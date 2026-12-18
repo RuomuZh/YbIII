@@ -1,7 +1,7 @@
 # Yb174 3D MOT simulation in atomsmltr
 
 Notes from a Claude Code session on 2026-12-14. The work was to check that the 3D MOT setup in
-`rz_3DMOTCoil_test/3DMOT_Debugging_12_14_26.ipynb` is configured correctly, then add simulations
+`rz_3DMOT_Debugging_12_14_26\3DMOT_Debugging_12_14_26.ipynb` is configured correctly, then add simulations
 that test it and plot the results.
 
 ---
